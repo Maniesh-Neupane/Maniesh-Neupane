@@ -5,6 +5,8 @@
 ### Web App Pentester • Offensive Security Researcher • AWS Cloud Security
 *Finding real-world security flaws in web applications and cloud infrastructure*
 
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&pause=1200&color=00FF7F&center=true&vCenter=true&width=750&lines=90%2B+Security+Bugs+Disclosed;Hall+of+Fame+%7C+Google+%C2%B7+Apple+%C2%B7+Microsoft;Web+App+Pentester+%7C+Bug+Bounty+Hunter;AWS+Cloud+Security+%7C+IAM+%7C+GuardDuty+%7C+CloudTrail;OWASP+Top+10+%7C+IDOR+%7C+SSRF+%7C+Auth+Bypass;MITRE+ATT%26CK+%7C+NIST+CSF" alt="Typing animation: 90+ security bugs disclosed, Hall of Fame, Web App Pentester, AWS Cloud Security, OWASP Top 10, MITRE ATT&CK" />
+
 </div>
 
 ---
@@ -73,7 +75,7 @@
   <img src="https://img.shields.io/badge/ScoutSuite-00ADEF?style=for-the-badge&logo=python&logoColor=white" alt="ScoutSuite">
   <img src="https://img.shields.io/badge/Prowler-232F3E?style=for-the-badge" alt="Prowler">
   <img src="https://img.shields.io/badge/Pacu-CC0000?style=for-the-badge" alt="Pacu">
-  <img src="https://img.shields.io/badge/boto3-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="boto3">
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
 </p>
 
 ### Infrastructure & Platform
@@ -119,7 +121,7 @@
 
 **Infrastructure as code & automation**
 - Terraform security review and misconfiguration scanning with Checkov
-- Python/boto3 automation for IAM and configuration auditing
+- Bash + AWS CLI automation for IAM and configuration auditing
 
 **Frameworks**
 - MITRE ATT&CK cloud technique mapping · NIST CSF
